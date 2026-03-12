@@ -1,0 +1,28 @@
+.svgScene {
+    display: block;
+    width: auto;
+    height: 100vh;
+    overflow: hidden;
+}
+
+@keyframes head-oscillate {
+    0%   { transform: rotate(4deg); }
+    50%  { transform: rotate(0deg); }
+    100% { transform: rotate(4deg); }
+}
+
+@keyframes arm-shake {
+    0%   { transform: rotate(-4deg); }
+    50%  { transform: rotate(4deg); }
+    100% { transform: rotate(-4deg); }
+}
+
+.head {
+    transform-origin: 255px 142px;
+    animation: head-oscillate 3.5s ease-in-out infinite;
+}
+
+.arm {
+    transform-origin: 232px 1493px;
+    animation: arm-shake 3.5s ease-in-out infinite;
+}
